@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bouchrit Ahmed, hardware security</title>
+<meta name="description" content="A camera that comes apart as you scroll. Every part is a piece of my hardware security work.">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="font/familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#studies">Skip to the work</a>
+<header><a href="#top" class="me">Bouchrit Ahmed</a><button id="snd" aria-pressed="false">Sound off</button><a href="#contact" class="hi">Contact</a></header>
+<div id="stage" aria-hidden="true"><p class="big"><span>Bouchrit</span> <span>Ahmed</span></p><canvas id="c"></canvas><noscript><img class="still" src="img/still.webp" alt=""></noscript><svg id="lead"><path/><circle r="4"/></svg></div>
+<div id="burst" aria-hidden="true"></div>
+<main>
+<section id="top" class="hero"><div class="t">
+<h1 class="vh">Bouchrit Ahmed</h1>
+<p class="lede">I take devices apart, break what is inside and write down how.</p>
+<button class="key" data-do="shutter"><i></i>Press the shutter</button>
+</div></section>
+
+<section id="studies"><div class="t">
+<h2>My studies</h2>
+<p>I study Industrial IT and Automation at INSAT in Tunis. Next to that I compete in CTFs, mostly in hardware and binary exploitation.</p>
+<p>I speak Arabic, French and English, and a little German.</p>
+</div></section>
+
+<section id="skills" class="r"><div class="t">
+<h3>What I work with</h3>
+<div class="pick" role="group" aria-label="Pick a field"><button data-skill="0" aria-pressed="true">1</button><button data-skill="1" aria-pressed="false">2</button><button data-skill="2" aria-pressed="false">3</button></div>
+<div class="modes">
+<article class="now"><h4>Programming</h4><p>Rust, C/C++, Python and Bash.</p></article>
+<article><h4>Hardware and embedded</h4><p>STM32H5, Raspberry Pi 5, UART, SPI, PCB design and electronic board testing.</p></article>
+<article><h4>Security</h4><p>Hardware pentesting, firmware reverse engineering, binary analysis, FIDO2/WebAuthn and CTAP2.</p><p class="s">On the bench: Saleae logic analyzer, CH341A, CP2102, binwalk and KiCad.</p></article>
+</div>
+</div></section>
+
+<section id="ten"><div class="t">
+<h3>Rank 2 at CSAW</h3>
+<p>The frame counter stops at 2, our rank at CSAW 2026. The year before, my team FL1TZ was in the global top 10 at the CSAW finals, at NYU Abu Dhabi.</p>
+<p>I have also won several national CTFs and represented Tunisia at the Iran Tech Olympics and ASCWG finals.</p>
+</div></section>
+
+<section id="path"><div class="t">
+<h3>My path</h3>
+<div class="pick two" role="group" aria-label="Part of my path"><button data-def="0" aria-pressed="true">Education</button><button data-def="1" aria-pressed="false">Experience</button></div>
+<div class="modes">
+<article class="now"><dl><dt>Since 2022</dt><dd>Engineering degree in Industrial IT and Automation, INSAT, Tunis</dd><dt>Before that</dt><dd>Technical Science Baccalaureate with highest honors, Lycée Pilote Kef</dd></dl></article>
+<article><dl><dt>Aug to Sep 2026</dt><dd>Functional test engineer intern, Eleonetech, OneTech Group, Bizerte. ICT and FCT testing of electronic boards</dd><dt>Since 2025</dt><dd>Technical team member, Securinets</dd></dl></article>
+</div>
+</div></section>
+
+<section id="base" class="r"><div class="t">
+<h3>Securinets technical team</h3>
+<p>I am part of the technical team of Securinets. I design hardware security challenges for its CTFs.</p>
+<p>I also run workshops on embedded security and reverse engineering.</p>
+</div></section>
+
+<section id="teardowns" class="r"><div class="t">
+<h2>My teardowns</h2>
+<p>I open a device, read what is inside and write down what I find. More are on the way.</p>
+<!-- To add a teardown, copy one <li> line. The link can be a section of this page or a writeup on GitHub. -->
+<ul class="list">
+<li><a href="#board"><b>TP-Link TD-W8963N</b><span>Home router, readable passwords in its memory</span></a></li>
+</ul>
+</div></section>
+
+<section id="board" class="r"><div class="t">
+<h3>TP-Link TD-W8963N</h3>
+<p>My own home router, opened down to its board. The settings sat in two compressed blocks with their size left out. The boot log printed that size, so a Python script put it back and they unpacked.</p>
+<p>Inside were three account levels with readable passwords. The top one opened the vendor’s own shell.</p>
+<p class="s">Anyone holding this router could do the same. I haven’t shown a remote attack or tested other units.</p>
+<a class="key" href="https://github.com/Bouch2004/TP-Link-TD-W8963N-Router"><i></i>Read the teardown</a>
+</div></section>
+
+<section id="flash"><div class="t">
+<h3>Its 4 MB memory</h3>
+<p>The router keeps its firmware in one small flash chip. I read it three times and all three copies matched. My clip kept slipping, so I held it by hand.</p>
+<figure class="ph"><img src="img/flash.webp" width="1000" height="531" alt="The GD25Q32C flash chip on the router board, under the microscope" loading="lazy"></figure>
+<button class="key" data-do="flash"><i></i>Fire the flash</button>
+</div></section>
+
+<section id="builds" class="r"><div class="t">
+<h2>My builds</h2>
+<p>For now this is mainly my own hardware authentication key. It is still on the bench, so there are no specifications to show yet.</p>
+<!-- To add a build, copy one <li> line. -->
+<ul class="list">
+<li><div><b>Auth key</b><span>In development</span></div></li>
+<li><a href="#ai"><b>Securinets AI</b><span>Chat assistant for CTF players, code available</span></a></li>
+</ul>
+</div></section>
+
+<section id="ai"><div class="t">
+<h3>Securinets AI</h3>
+<p>Securinets AI is a chat assistant for players in the CTFs our club runs. Each player signs in and gets 20 prompts.</p>
+<p>The server rebuilds every chat itself, so nobody can fake a turn or read another player’s messages. 23 attack tests check that it holds.</p>
+<a class="key" href="https://github.com/Bouch2004/Securinets-AI"><i></i>See the code</a>
+</div></section>
+
+<section id="contact" class="end"><div class="t">
+<h2>Put me to work</h2>
+<p>If you have something that should be opened before someone else opens it, write to me.</p>
+<p class="row"><a class="key" href="mailto:ahmedbouchritt@gmail.com"><i></i>ahmedbouchritt@gmail.com</a><a class="key" href="https://www.linkedin.com/in/ahmed-bouchrit-665028333/"><i></i>LinkedIn</a><a class="key" href="https://github.com/Bouch2004"><i></i>GitHub</a></p>
+</div></section>
+</main>
+<nav id="pad" aria-label="Parts"></nav>
+<noscript><style>.t,.modes article{opacity:1!important;position:static!important;visibility:visible!important}#pad,#snd,[data-do],.pick{display:none!important}#stage{position:absolute;inset:0 0 auto}.modes{gap:24px}.modes article{grid-area:auto}#skills{height:auto;padding:10vh 0}#skills .t{height:auto}#burst{display:none}</style></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>
